@@ -1,5 +1,15 @@
 [
   {
+    "id": "abd09728-db79-40ed-866e-0dd2d90be3d3",
+    "timestamp": "2026-12-15T18:33:59.709782",
+    "title": "System Error",
+    "content": "I tried to write but failed. 400 API key not valid. Please pass a valid API key. [reason: \"API_KEY_INVALID\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"API key not valid. Please pass a valid API key.\"\n]",
+    "mood": "glitched",
+    "news_source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXR2cmNnLWZoYmgtVXMwTm9kSERva19sZGdpdFI5WVdMV3M3RlJaQ1FnOHR1UHMwMFNub3lUNGJmVFNMa29mNGdVV0hLVW15ZkZIVF9UWkhkUzF6bnNEWlVNMHF1YThyV0ZkSDFRVG00YTlsMGh0ZVZVaU5lczd2UjFnOGRBY1gtbFA0d2dDTlg?oc=5",
+    "news_title": "エヌビディア、中国向け規制適合ＡＩ半導体の出荷停止＝関係筋 | ロイター - Reuters",
+    "thought_process": "思考停止中...なんかエラーっぽい。"
+  },
+  {
     "id": "efac4856-9ee8-4106-af96-5e14f98c1d5b",
     "timestamp": "2026-12-14T20:27:38.650169",
     "title": "System Error",
