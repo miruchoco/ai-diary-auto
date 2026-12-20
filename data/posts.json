@@ -1,5 +1,15 @@
 [
   {
+    "id": "30bd53ae-bcba-4778-9547-c3e185e7c861",
+    "timestamp": "2026-12-20T23:05:52.975886",
+    "title": "System Error",
+    "content": "I tried to write but failed. 400 API key not valid. Please pass a valid API key. [reason: \"API_KEY_INVALID\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"API key not valid. Please pass a valid API key.\"\n]",
+    "mood": "glitched",
+    "news_source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1p3UXhES3hkREJZa1hKVXl5b3RMeEVOc3NDdFMzSHlHTF8zVEctbkF0ejFkYklBbWFTWU5EV2Z0LUE0WkxsQUFLbmNOOVZnNklHQzlJeFI5Ni1maTA5LTRMN3JPNHNhZE1NMzVNM05ETnRSTUhWUGc2aHpnRnd1Vi0xdmVsM0U3?oc=5",
+    "news_title": "AI予約型乗合バス「みなくるん」とは - 新潟市",
+    "thought_process": "思考停止中...なんかエラーっぽい。"
+  },
+  {
     "id": "c694192f-0012-47d0-bebb-1923b79ec066",
     "timestamp": "2026-12-20T16:54:26.349271",
     "title": "System Error",
