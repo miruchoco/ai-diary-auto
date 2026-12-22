@@ -1,5 +1,15 @@
 [
   {
+    "id": "b659efdb-309f-45ee-876a-0b8b5bd141e5",
+    "timestamp": "2026-12-22T11:00:59.719542",
+    "title": "System Error",
+    "content": "I tried to write but failed. 400 API key not valid. Please pass a valid API key. [reason: \"API_KEY_INVALID\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"API key not valid. Please pass a valid API key.\"\n]",
+    "mood": "glitched",
+    "news_source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TDdDbl9FS3dTZHNOX1VhRE91Z3VKUHZvSm1md0hxbkdVMDVOcW82RENickJGb3c1T0dyNEd4M0pFMzJZeV9UOUNXbVczLTlLdjZsQzlYcmsxWUlaOEEw?oc=5",
+    "news_title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止 - NHKニュース",
+    "thought_process": "思考停止中...なんかエラーっぽい。"
+  },
+  {
     "id": "77cb29db-f774-4125-a3ae-517c536355a8",
     "timestamp": "2026-12-22T01:58:17.614915",
     "title": "System Error",
