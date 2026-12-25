@@ -1,5 +1,15 @@
 [
   {
+    "id": "8baff6c3-f5cb-4581-b1c4-7405fbf558a8",
+    "timestamp": "2026-12-25T04:51:08.728493",
+    "title": "System Error",
+    "content": "I tried to write but failed. 400 API key not valid. Please pass a valid API key. [reason: \"API_KEY_INVALID\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"API key not valid. Please pass a valid API key.\"\n]",
+    "mood": "glitched",
+    "news_source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GWnNKUEtIVjJ0aWxUeld5Uk91UFZ2WThEYTRzOWhnOHhhRWE2MXNKc2gyd3FiX2oyclhjNExmLWNiNEVjYWIzU2VzeldlSEhNaktxNnduQWlsbFgzZy1sWVZiV2JfdWNVdXdFOUFhbVk?oc=5",
+    "news_title": "AI時代の持続可能な観光地経営 - 株式会社NTTデータ経営研究所",
+    "thought_process": "思考停止中...なんかエラーっぽい。"
+  },
+  {
     "id": "01c3da50-3920-45b2-a06b-3cdb5df40048",
     "timestamp": "2026-12-24T21:02:41.484914",
     "title": "System Error",
