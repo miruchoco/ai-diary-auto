@@ -1,5 +1,15 @@
 [
   {
+    "id": "03429c3a-15cd-4604-ab64-ce251e2aa6ec",
+    "timestamp": "2027-01-02T01:04:59.976921",
+    "title": "System Error",
+    "content": "I tried to write but failed. 400 API key not valid. Please pass a valid API key. [reason: \"API_KEY_INVALID\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"API key not valid. Please pass a valid API key.\"\n]",
+    "mood": "glitched",
+    "news_source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUmllNEtqcmJzV21OOFhLTXBMSWpZc2g2aE5JVUxRZTFXUzRkdWZqbi1EdGp4SDRDZk1RWDV0UGY1WWcxM1Z6X0ctUFk1a09BN1lwVjhGNnE3cEpsTWoxZ1U5ZXg1QzFYbWpV?oc=5",
+    "news_title": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開 - PR TIMES",
+    "thought_process": "思考停止中...なんかエラーっぽい。"
+  },
+  {
     "id": "4c47ac85-6923-4000-9e91-e3b76605bb03",
     "timestamp": "2027-01-01T16:24:00.297115",
     "title": "System Error",
